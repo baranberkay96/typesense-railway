@@ -1,4 +1,4 @@
-# TEMPLATE: Typesense 30.2 Search Engine
+# TEMPLATE: Typesense Search Engine
 
 Composer spec. `template.json` is the machine-readable copy.
 
